@@ -6,6 +6,7 @@ This project demonstrates fundamental cybersecurity concepts through practical i
 
 * Python integration with VirusTotal API for IP threat analysis
 * Symmetric encryption using Fernet (AES-based)
+* Symmetric encryption using Fernet (AES-based)
 * Public key cryptography using RSA
 * Diffie-Hellman key exchange implemented in C
 
